@@ -3,12 +3,11 @@
 /* ---------- Site settings: edit these ---------- */
 const SITE = {
   name: "Watch Store",
-  phoneDisplay: "+91 9961821977",
-  phoneHref: "tel:+919961821977",
-  whatsappDisplay: "776670950",
+  phoneDisplay: "+91 77366 70950",
+  phoneHref: "tel:+917736670950",
+  whatsappDisplay: "+91 77366 70950",
   // WhatsApp links need the full international number, digits only (country code, no "+").
-  // "776670950" is only 9 digits: check it and add the country code (for example "91...").
-  whatsappNumber: "776670950",
+  whatsappNumber: "917736670950",
   instagramHandle: "@iyaz_li_",
   instagramUrl: "https://instagram.com/iyaz_li_",
   email: "iyaskanichirakkal.y@gmail.com",
@@ -17,13 +16,13 @@ const SITE = {
 };
 
 /* ---------- Products ----------
-   price: a number shows the price and "Add to Bag".
+   price: a number shows the price and "Add to Cart". Prices marked SAMPLE are placeholders.
           null shows "Price on request" and an "Enquire on WhatsApp" button.
    image: a file in the images/ folder, or null for a placeholder.
    own:   true for your own Watch Store products. */
 const PRODUCTS = [
   {
-    id: "aurelia-steel", own: true, brand: "Watch Store", name: "Aurelia Steel", category: "Dress", price: null,
+    id: "aurelia-steel", own: true, brand: "Watch Store", name: "Aurelia Steel", category: "Dress", price: 6999, // SAMPLE price: replace with yours
     image: "images/own-aurelia-steel.png",
     summary: "Silver Sunray Dial · Steel Bracelet",
     description: "A silver sunray dial framed by a fluted steel bezel, with a date window and a brushed-and-polished steel bracelet.",
@@ -31,7 +30,7 @@ const PRODUCTS = [
     specs: [["Dial", "Silver sunray"], ["Bezel", "Fluted steel"], ["Bracelet", "Stainless steel"], ["Complication", "Date"]],
   },
   {
-    id: "aviator-blue", own: true, brand: "Watch Store", name: "Aviator Blue", category: "Sports", price: null,
+    id: "aviator-blue", own: true, brand: "Watch Store", name: "Aviator Blue", category: "Sports", price: 5499, // SAMPLE price: replace with yours
     image: "images/own-aviator-blue.jpg",
     summary: "Blue Dial · Black Leather Strap",
     description: "A blue pilot-style watch with large Arabic numerals, an inner 24-hour scale, a date window and a black leather strap.",
@@ -39,7 +38,7 @@ const PRODUCTS = [
     specs: [["Dial", "Blue, Arabic numerals, 24-hour scale"], ["Case", "Blue"], ["Strap", "Black leather"], ["Complication", "Date"]],
   },
   {
-    id: "skeleton-chronograph-gold", own: true, brand: "Watch Store", name: "Skeleton Chronograph Gold", category: "Chronograph", price: null,
+    id: "skeleton-chronograph-gold", own: true, brand: "Watch Store", name: "Skeleton Chronograph Gold", category: "Chronograph", price: 8999, // SAMPLE price: replace with yours
     image: "images/own-skeleton-chronograph-gold.jpg",
     summary: "Gold Case · Skeleton Dial",
     description: "A gold chronograph with a white Roman-numeral dial, three sub-dials over an open skeleton centre, and a black leather strap.",
@@ -47,7 +46,7 @@ const PRODUCTS = [
     specs: [["Case", "Gold tone"], ["Dial", "White, Roman numerals, skeleton centre"], ["Sub-dials", "Three"], ["Strap", "Black leather"]],
   },
   {
-    id: "heritage-dress-gold", own: true, brand: "Watch Store", name: "Heritage Dress Gold", category: "Dress", price: null,
+    id: "heritage-dress-gold", own: true, brand: "Watch Store", name: "Heritage Dress Gold", category: "Dress", price: 7499, // SAMPLE price: replace with yours
     image: "images/own-heritage-dress-gold.jpg",
     summary: "White Dial · Black Leather Strap",
     description: "A slim gold dress watch with a clean white dial, three sub-dials and gold hands, on a black croc-pattern leather strap.",
@@ -55,7 +54,7 @@ const PRODUCTS = [
     specs: [["Case", "Gold tone"], ["Dial", "White, three sub-dials"], ["Strap", "Black croc-pattern leather"]],
   },
   {
-    id: "citizen-automatic-open-heart", brand: "Citizen", name: "Automatic Open Heart, Two-Tone", category: "Automatic", price: null,
+    id: "citizen-automatic-open-heart", brand: "Citizen", name: "Automatic Open Heart, Two-Tone", category: "Automatic", price: 24999, // SAMPLE price: replace with yours
     image: "images/citizen-automatic-open-heart-2.jpg",
     summary: "Open Heart Dial · Two-Tone Bracelet",
     description: "A patterned silver dial with gold Roman numerals and an open-heart window onto the automatic movement, on a two-tone steel and gold bracelet.",
@@ -63,7 +62,7 @@ const PRODUCTS = [
     specs: [["Movement", "Automatic"], ["Dial", "Silver, gold Roman numerals, open heart"], ["Bracelet", "Two-tone steel and gold"]],
   },
   {
-    id: "pagani-design-day-date-gold", brand: "Pagani Design", name: "Automatic Day-Date, Gold", category: "Automatic", price: null,
+    id: "pagani-design-day-date-gold", brand: "Pagani Design", name: "Automatic Day-Date, Gold", category: "Automatic", price: 12999, // SAMPLE price: replace with yours
     image: "images/pagani-design-day-date-gold.jpg",
     summary: "White Dial · Gold Bracelet",
     description: "A gold watch with a fluted bezel, a white dial with gold Roman numerals, day and date windows, and a gold link bracelet.",
@@ -71,7 +70,7 @@ const PRODUCTS = [
     specs: [["Movement", "Automatic"], ["Water Resistance", "100m / 330ft"], ["Dial", "White, Roman numerals"], ["Complications", "Day and date"], ["Bracelet", "Gold tone"]],
   },
   {
-    id: "pagani-design-day-date-meteorite", brand: "Pagani Design", name: "Automatic Day-Date, Meteorite", category: "Automatic", price: null,
+    id: "pagani-design-day-date-meteorite", brand: "Pagani Design", name: "Automatic Day-Date, Meteorite", category: "Automatic", price: 13999, // SAMPLE price: replace with yours
     image: "images/pagani-design-day-date-silver.jpg",
     summary: "Meteorite Dial · Steel Bracelet",
     description: "A fluted steel bezel and a textured meteorite-style silver dial with baton markers, day and date windows, on a steel bracelet.",
@@ -79,7 +78,7 @@ const PRODUCTS = [
     specs: [["Movement", "Automatic"], ["Water Resistance", "100m / 330ft"], ["Dial", "Silver meteorite pattern"], ["Complications", "Day and date"], ["Bracelet", "Stainless steel"]],
   },
   {
-    id: "britime-open-balance-green", brand: "Britime London", name: "Open Balance, Green", category: "Dress", price: null,
+    id: "britime-open-balance-green", brand: "Britime London", name: "Open Balance, Green", category: "Dress", price: 8499, // SAMPLE price: replace with yours
     image: "images/britime-open-balance-green.jpg",
     summary: "Green Dial · Green Leather Strap",
     description: "A gold case and green Roman-numeral dial, with a small hours-and-minutes dial above an open balance-wheel window, on a green leather strap.",
@@ -87,7 +86,7 @@ const PRODUCTS = [
     specs: [["Case", "Gold tone"], ["Dial", "Green, Roman numerals, open balance"], ["Strap", "Green leather"]],
   },
   {
-    id: "matrix-day-date-teal", brand: "Matrix", name: "Day-Date, Teal", category: "Sports", price: null,
+    id: "matrix-day-date-teal", brand: "Matrix", name: "Day-Date, Teal", category: "Sports", price: 2999, // SAMPLE price: replace with yours
     image: "images/matrix-day-date-teal.webp",
     summary: "Teal Dial · Steel Bracelet",
     description: "A teal sunray dial with day and date windows and a small sub-dial, in a polished steel case on a steel link bracelet.",
@@ -95,7 +94,7 @@ const PRODUCTS = [
     specs: [["Dial", "Teal sunray, sub-dial"], ["Complications", "Day and date"], ["Bracelet", "Stainless steel"]],
   },
   {
-    id: "rolex-submariner-date", brand: "Rolex", name: "Submariner Date", category: "Sports", price: null,
+    id: "rolex-submariner-date", brand: "Rolex", name: "Submariner Date", category: "Sports", price: 1150000, // SAMPLE price: replace with yours
     image: null,
     summary: "Black Dial · Steel Bracelet",
     description: "Black dial and black rotating diver's bezel with a date window, on a steel bracelet.",
@@ -103,7 +102,7 @@ const PRODUCTS = [
     specs: [["Dial", "Black"], ["Bezel", "Black rotating"], ["Bracelet", "Stainless steel"]],
   },
   {
-    id: "rolex-gmt-master-pepsi", brand: "Rolex", name: "GMT-Master “Pepsi” (Vintage)", category: "Sports", price: null,
+    id: "rolex-gmt-master-pepsi", brand: "Rolex", name: "GMT-Master “Pepsi” (Vintage)", category: "Sports", price: 1800000, // SAMPLE price: replace with yours
     image: null,
     summary: "Blue & Red Bezel · Steel Bracelet",
     description: "A vintage GMT-Master with the blue and red 24-hour bezel, black dial and steel bracelet.",
@@ -140,7 +139,7 @@ function whatsappUrl(text) {
 function enquire(id) {
   const p = getProduct(id);
   if (!p) return;
-  window.open(whatsappUrl(`Hello ${SITE.name}, could you tell me the price and availability of the ${fullName(p)}?`), "_blank", "noopener");
+  window.open(whatsappUrl(`Hello ${SITE.name}, I have a question about the ${fullName(p)}.`), "_blank", "noopener");
 }
 
 /* Missing photo files show a quiet placeholder instead of a broken image. */
@@ -186,7 +185,14 @@ function addProductToCart(id) {
   if (existing) existing.qty += 1;
   else cart.push({ id: p.id, name: fullName(p), price: p.price, variant: p.variant, image: p.image, qty: 1 });
   saveCart(cart);
-  showToast(fullName(p) + " added to bag");
+  return p;
+}
+/* Add a watch, then go to the cart page (the cart shows "added" once it opens). */
+function addAndOpenCart(id) {
+  const p = addProductToCart(id);
+  if (!p) return;
+  try { sessionStorage.setItem("watch_store_added", fullName(p)); } catch (e) {}
+  location.href = "cart.html";
 }
 function updateQty(index, delta) {
   const cart = getCart();
@@ -251,8 +257,8 @@ function renderHeader(page) {
       <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">${desktop}</nav>
       <div class="flex items-center gap-gutter-sm">
         <a href="shop.html" aria-label="Search collection" class="header-icon inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-200">${icon("search", "text-[20px]")}</a>
-        <a href="cart.html" aria-label="Shopping bag" class="header-icon relative inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface transition-colors duration-200 ${cartActive}">
-          ${icon("shopping_bag", "text-[20px]")}
+        <a href="cart.html" aria-label="Cart" class="header-icon relative inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface transition-colors duration-200 ${cartActive}">
+          ${icon("shopping_cart", "text-[20px]")}
           <span id="nav-bag-count" class="header-badge hidden absolute top-1 right-1 min-w-4 h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-mono text-[11px] items-center justify-center tabular-nums"></span>
         </a>
         <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="header-icon md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-200">${icon("menu", "text-[22px]")}</button>
@@ -295,7 +301,7 @@ function updateBadge() {
 function renderFooter() {
   const el = $("#site-footer");
   if (!el) return;
-  const links = [["index.html", "Home"], ["shop.html", "Shop Collection"], ["cart.html", "Shopping Bag"], ["checkout.html", "WhatsApp Checkout"], ["contact.html", "Contact Us"]]
+  const links = [["index.html", "Home"], ["shop.html", "Shop Collection"], ["cart.html", "Cart"], ["contact.html", "Contact Us"]]
     .map(([h, l]) => `<a href="${h}" class="font-body text-body-md text-light-inverse-primary hover:text-light-on-primary">${l}</a>`)
     .join("");
   el.className = "bg-light-primary-container text-light-on-primary-container border-t border-light-outline-variant";
@@ -327,7 +333,7 @@ function renderFooter() {
 function productAction(p, size = "md") {
   const pad = size === "lg" ? "px-gutter-xl py-gutter-md text-label-lg" : "px-gutter-md py-gutter-sm text-label-md";
   return typeof p.price === "number"
-    ? `<button type="button" data-add="${p.id}" class="${pad} bg-light-primary text-light-on-primary rounded-sm font-body uppercase tracking-widest transition-colors duration-200 hover:bg-light-primary-container">Add to Bag</button>`
+    ? `<button type="button" data-add="${p.id}" class="${pad} bg-light-primary text-light-on-primary rounded-sm font-body uppercase tracking-widest transition-colors duration-200 hover:bg-light-primary-container inline-flex items-center justify-center gap-gutter-xs">${icon("add_shopping_cart", "text-[16px]")}Add to Cart</button>`
     : `<button type="button" data-enquire="${p.id}" class="${pad} inline-flex items-center justify-center gap-gutter-xs bg-light-primary text-light-on-primary rounded-sm font-body uppercase tracking-widest transition-colors duration-200 hover:bg-light-primary-container">${icon("chat", "text-[16px]")}Enquire</button>`;
 }
 
@@ -354,7 +360,7 @@ function productCard(p) {
 
 document.addEventListener("click", (e) => {
   const add = e.target.closest("[data-add]");
-  if (add) return addProductToCart(add.dataset.add);
+  if (add) return addAndOpenCart(add.dataset.add);
   const enq = e.target.closest("[data-enquire]");
   if (enq) enquire(enq.dataset.enquire);
 });
@@ -446,10 +452,8 @@ function initProduct() {
   }
   document.title = `${fullName(p)} — ${SITE.name}`;
   const priced = typeof p.price === "number";
-  const actions = priced
-    ? `<button type="button" data-add="${p.id}" class="flex-1 inline-flex items-center justify-center px-gutter-xl py-gutter-md bg-light-primary text-light-on-primary rounded-sm font-body text-label-lg uppercase tracking-widest transition-colors duration-200 hover:bg-light-primary-container">Add to Cart</button>
-       <button type="button" id="buy-now" class="flex-1 inline-flex items-center justify-center px-gutter-xl py-gutter-md bg-light-surface-container-lowest text-light-on-surface border border-light-primary rounded-sm font-body text-label-lg uppercase tracking-widest transition-colors duration-200 hover:bg-light-surface-container-low">Buy Now</button>`
-    : `<button type="button" data-enquire="${p.id}" class="flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md bg-light-primary text-light-on-primary rounded-sm font-body text-label-lg uppercase tracking-widest transition-colors duration-200 hover:bg-light-primary-container">${icon("chat", "text-[18px]")}Enquire on WhatsApp</button>`;
+  const actions = `${priced ? `<button type="button" data-add="${p.id}" class="flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md bg-light-primary text-light-on-primary rounded-sm font-body text-label-lg uppercase tracking-widest transition-colors duration-200 hover:bg-light-primary-container">${icon("add_shopping_cart", "text-[18px]")}Add to Cart</button>` : ""}
+       <button type="button" data-enquire="${p.id}" class="flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md ${priced ? "bg-light-surface-container-lowest text-light-on-surface border border-light-primary hover:bg-light-surface-container-low" : "bg-light-primary text-light-on-primary hover:bg-light-primary-container"} rounded-sm font-body text-label-lg uppercase tracking-widest transition-colors duration-200">${icon("chat", "text-[18px]")}Ask on WhatsApp</button>`;
 
   root.innerHTML = `
     <nav aria-label="Breadcrumb" class="mb-gutter-xl flex flex-wrap items-center gap-gutter-sm font-body text-label-md uppercase tracking-widest text-light-on-surface-variant">
@@ -469,7 +473,7 @@ function initProduct() {
         </div>
         <p class="font-body text-body-lg text-light-on-surface-variant text-pretty">${esc(p.description)}</p>
         <div class="flex flex-col sm:flex-row gap-gutter-md pt-gutter-sm">${actions}</div>
-        ${priced ? "" : `<p class="font-body text-body-md text-light-on-surface-variant -mt-gutter-sm">Message us on WhatsApp for the current price and availability.</p>`}
+        ${priced ? `<p class="font-body text-body-md text-light-on-surface-variant -mt-gutter-sm">Questions about this watch? Ask us on WhatsApp.</p>` : ""}
         <div class="border-t border-light-outline-variant pt-gutter-lg mt-gutter-xs flex flex-col gap-gutter-sm">
           <h2 class="font-body text-label-lg uppercase tracking-widest text-light-on-surface mb-gutter-xs">Details</h2>
           ${p.specs
@@ -483,52 +487,54 @@ function initProduct() {
       </div>
     </div>`;
 
-  const buy = $("#buy-now");
-  if (buy) buy.addEventListener("click", () => { addProductToCart(p.id); location.href = "checkout.html"; });
 }
 
 function initCart() {
-  function render() {
-    const cart = getCart();
-    const subtotal = cartSubtotal();
-    $("#cart-subtotal").textContent = formatPrice(subtotal);
-    $("#cart-total").textContent = formatPrice(subtotal);
-    const checkout = $("#checkout-link");
-    checkout.classList.toggle("pointer-events-none", cart.length === 0);
-    checkout.classList.toggle("opacity-40", cart.length === 0);
-    checkout.setAttribute("aria-disabled", String(cart.length === 0));
+  const form = $("#order-form");
+  const orderBtn = $("#order-btn");
 
-    $("#cart-items").innerHTML = cart.length
-      ? cart
-          .map(
-            (item, idx) => `
+  function itemRow(item, idx) {
+    return `
         <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-lg">
           <div class="flex items-center gap-gutter-lg">
             <a href="product.html?id=${item.id}" class="relative w-24 h-28 bg-white border border-light-outline-variant rounded-sm overflow-hidden shrink-0">
               ${item.image ? `<img src="${item.image}" alt="${esc(item.name)}" class="absolute inset-0 w-full h-full object-contain p-gutter-xs">` : placeholder(item.name)}
             </a>
             <div class="flex flex-col gap-gutter-xs">
-              <h3 class="font-headline text-title-lg text-light-on-surface">${esc(item.name)}</h3>
+              <a href="product.html?id=${item.id}" class="hover:underline"><h3 class="font-headline text-title-lg text-light-on-surface">${esc(item.name)}</h3></a>
               <p class="font-body text-body-md text-light-on-surface-variant">${esc(item.variant)}</p>
               <span class="font-body text-title-md text-light-on-surface tabular-nums">${formatPrice(item.price)}</span>
             </div>
           </div>
           <div class="flex items-center gap-gutter-lg self-end sm:self-center">
             <div class="inline-flex items-center border border-light-outline-variant rounded-sm">
-              <button type="button" data-qty="${idx}" data-delta="-1" aria-label="Decrease quantity" class="w-9 h-9 flex items-center justify-center text-light-on-surface hover:bg-light-surface-container transition-colors duration-200">${icon("remove", "text-[18px]")}</button>
-              <span class="w-10 text-center font-mono text-mono-md text-light-on-surface tabular-nums">${item.qty}</span>
-              <button type="button" data-qty="${idx}" data-delta="1" aria-label="Increase quantity" class="w-9 h-9 flex items-center justify-center text-light-on-surface hover:bg-light-surface-container transition-colors duration-200">${icon("add", "text-[18px]")}</button>
+              <button type="button" data-qty="${idx}" data-delta="-1" aria-label="One less ${esc(item.name)}" class="w-9 h-9 flex items-center justify-center text-light-on-surface hover:bg-light-surface-container transition-colors duration-200">${icon("remove", "text-[18px]")}</button>
+              <span class="w-10 text-center font-mono text-mono-md text-light-on-surface tabular-nums" aria-label="Quantity">${item.qty}</span>
+              <button type="button" data-qty="${idx}" data-delta="1" aria-label="One more ${esc(item.name)}" class="w-9 h-9 flex items-center justify-center text-light-on-surface hover:bg-light-surface-container transition-colors duration-200">${icon("add", "text-[18px]")}</button>
             </div>
-            <span class="font-body text-title-md text-light-on-surface tabular-nums min-w-[80px] text-right">${formatPrice(item.price * item.qty)}</span>
-            <button type="button" data-remove="${idx}" aria-label="Remove item" class="w-9 h-9 rounded-full flex items-center justify-center text-light-on-surface-variant hover:text-light-error hover:bg-light-surface-container transition-colors duration-200">${icon("delete", "text-[18px]")}</button>
+            <span class="font-body text-title-md text-light-on-surface tabular-nums min-w-[96px] text-right">${formatPrice(item.price * item.qty)}</span>
+            <button type="button" data-remove="${idx}" aria-label="Remove ${esc(item.name)}" class="w-9 h-9 rounded-full flex items-center justify-center text-light-on-surface-variant hover:text-light-error hover:bg-light-surface-container transition-colors duration-200">${icon("delete", "text-[18px]")}</button>
           </div>
-        </article>`,
-          )
-          .join("")
+        </article>`;
+  }
+
+  function render() {
+    const cart = getCart();
+    const count = cartCount();
+    const subtotal = cartSubtotal();
+    $("#summary-count").textContent = `Subtotal (${count} ${count === 1 ? "watch" : "watches"})`;
+    $("#cart-subtotal").textContent = formatPrice(subtotal);
+    $("#cart-total").textContent = formatPrice(subtotal);
+    orderBtn.disabled = cart.length === 0;
+    $("#details-section").classList.toggle("hidden", cart.length === 0);
+    $("#add-more").classList.toggle("hidden", cart.length === 0);
+    $("#cart-items").innerHTML = cart.length
+      ? cart.map(itemRow).join("")
       : `<div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-xl text-center flex flex-col items-center gap-gutter-md">
-           <p class="font-headline text-headline-md text-light-on-surface">Your shopping bag is empty</p>
-           <p class="font-body text-body-md text-light-on-surface-variant max-w-prose">For watches marked “Price on request”, use the Enquire button and we’ll reply on WhatsApp.</p>
-           <a href="shop.html" class="px-gutter-xl py-gutter-md bg-light-primary text-light-on-primary rounded-sm font-body text-label-lg uppercase tracking-widest">Explore Watches</a>
+           ${icon("shopping_cart", "text-[40px] text-light-on-surface-variant")}
+           <p class="font-headline text-headline-md text-light-on-surface">Your cart is empty</p>
+           <p class="font-body text-body-md text-light-on-surface-variant max-w-prose">Tap “Add to Cart” on any watch and it will appear here.</p>
+           <a href="shop.html" class="inline-flex items-center gap-gutter-sm px-gutter-xl py-gutter-md bg-light-primary text-light-on-primary rounded-sm font-body text-label-lg uppercase tracking-widest hover:bg-light-primary-container">${icon("add", "text-[18px]")}Add watches</a>
          </div>`;
   }
 
@@ -539,53 +545,51 @@ function initCart() {
     else if (t.dataset.remove !== undefined) removeItem(Number(t.dataset.remove));
     render();
   });
-  render();
-}
 
-function initCheckout() {
-  const cart = getCart();
-  $("#checkout-total").textContent = formatPrice(cartSubtotal());
-  $("#order-btn").disabled = cart.length === 0;
-  $("#checkout-items").innerHTML = cart.length
-    ? cart
-        .map(
-          (item) => `
-      <div class="flex items-center justify-between gap-gutter-md">
-        <div class="flex items-center gap-gutter-md">
-          <div class="relative w-14 h-16 bg-white border border-light-outline-variant rounded-sm overflow-hidden shrink-0">
-            ${item.image ? `<img src="${item.image}" alt="${esc(item.name)}" class="absolute inset-0 w-full h-full object-contain p-gutter-xs">` : placeholder(item.name)}
-          </div>
-          <div>
-            <p class="font-headline text-title-md text-light-on-surface">${esc(item.name)}</p>
-            <p class="font-body text-label-md text-light-on-surface-variant">${esc(item.variant)} &times; ${item.qty}</p>
-          </div>
-        </div>
-        <span class="font-body text-title-md text-light-on-surface tabular-nums">${formatPrice(item.price * item.qty)}</span>
-      </div>`,
-        )
-        .join("")
-    : `<p class="font-body text-body-md text-light-on-surface-variant">Your bag is empty. <a href="shop.html" class="underline underline-offset-4 text-light-on-surface">Explore watches</a></p>`;
-
-  $("#checkout-form").addEventListener("submit", (e) => {
+  form.addEventListener("submit", (e) => {
     e.preventDefault();
     const items = getCart();
     if (!items.length) return;
-    const f = new FormData(e.currentTarget);
+    const f = new FormData(form);
     const get = (k) => String(f.get(k) || "").trim();
     const lines = [
       `Hello ${SITE.name}, I would like to place an order:`,
       "",
-      ...items.map((i) => `• ${i.name} (${i.variant}) x${i.qty} — ${formatPrice(i.price * i.qty)}`),
+      ...items.map((i) => `• ${i.name} x${i.qty} — ${formatPrice(i.price * i.qty)}`),
       "",
       `Total: ${formatPrice(cartSubtotal())}`,
+      "",
       `Name: ${get("name")}`,
       `Phone: ${get("phone")}`,
       `Email: ${get("email")}`,
       `Address: ${[get("address"), get("city"), get("zip")].filter(Boolean).join(", ")}`,
-      get("note") ? `Note: ${get("note")}` : "",
-    ].filter(Boolean);
-    window.open(whatsappUrl(lines.join("\n")), "_blank", "noopener");
+      ...(get("note") ? [`Note: ${get("note")}`] : []),
+    ];
+    const url = whatsappUrl(lines.join("\n"));
+    window.open(url, "_blank", "noopener");
+    // Order sent: empty the cart and show the thank-you panel.
+    saveCart([]);
+    form.reset();
+    $("#order-reopen").setAttribute("href", url);
+    $("#cart-layout").classList.add("hidden");
+    $("#order-done").classList.remove("hidden");
+    $("#order-done").classList.add("flex");
+    window.scrollTo(0, 0);
   });
+
+  render();
+
+  let added = null;
+  try {
+    added = sessionStorage.getItem("watch_store_added");
+    sessionStorage.removeItem("watch_store_added");
+  } catch (e) {}
+  if (added) showToast(added + " added to your cart");
+}
+
+/* The old checkout page now lives inside the cart page. */
+function initCheckout() {
+  location.replace("cart.html");
 }
 
 function initContact() {
