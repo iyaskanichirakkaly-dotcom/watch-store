@@ -4,7 +4,7 @@ import PageHeader from "@/components/PageHeader";
 import { SITE } from "@/lib/site";
 import ContactForm from "./ContactForm";
 
-export const metadata: Metadata = { title: "Contact Atelier" };
+export const metadata: Metadata = { title: "Contact Us" };
 
 const CHANNELS = [
   { icon: "call", label: "Telephone", value: SITE.phoneDisplay, href: SITE.phoneHref, mono: true },
@@ -17,9 +17,9 @@ export default function ContactPage() {
   return (
     <div className="max-w-[1360px] w-full mx-auto px-gutter-lg py-section">
       <PageHeader
-        eyebrow="Private Client Services"
-        title="Contact Atelier"
-        description="Reach our horology specialists for bespoke inquiries, strap fittings, or private viewing appointments."
+        eyebrow="Get in Touch"
+        title="Contact Us"
+        description="Ask about a watch, its price or availability, straps, or servicing. We are happy to help."
       />
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">

@@ -86,12 +86,12 @@ export default function Navbar() {
           </Link>
           <Link
             href="/cart"
-            aria-label={`Shopping bag, ${count} items`}
+            aria-label={`Cart, ${count} items`}
             className={`header-icon relative inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface transition-colors duration-200 ${
               onCart ? "bg-light-surface-container" : "hover:bg-light-surface-container"
             }`}
           >
-            <Icon name="shopping_bag" className="text-[20px]" />
+            <Icon name="shopping_cart" className="text-[20px]" />
             {ready && count > 0 && (
               <span className="header-badge absolute top-1 right-1 min-w-4 h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-mono text-[11px] flex items-center justify-center tabular-nums">
                 {count}

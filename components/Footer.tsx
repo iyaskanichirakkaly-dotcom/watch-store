@@ -4,9 +4,8 @@ import { SITE } from "@/lib/site";
 const LINKS = [
   { href: "/", label: "Home" },
   { href: "/shop", label: "Shop Collection" },
-  { href: "/cart", label: "Shopping Bag" },
-  { href: "/checkout", label: "WhatsApp Checkout" },
-  { href: "/contact", label: "Contact Atelier" },
+  { href: "/cart", label: "Cart" },
+  { href: "/contact", label: "Contact Us" },
 ];
 
 export default function Footer() {
@@ -16,8 +15,8 @@ export default function Footer() {
         <div className="md:col-span-5 flex flex-col gap-gutter-md">
           <span className="font-headline text-headline-md tracking-widest uppercase text-light-on-primary">{SITE.name}</span>
           <p className="font-body text-body-md text-light-inverse-primary max-w-prose">
-            Monochrome luxury horology crafted with architectural restraint. Direct concierge acquisition and insured
-            worldwide delivery.
+            Watches from leading brands, alongside our own Watch Store collection. Order or ask about any watch directly
+            on WhatsApp.
           </p>
         </div>
 
@@ -32,7 +31,7 @@ export default function Footer() {
 
         <div className="md:col-span-4 flex flex-col gap-gutter-sm">
           <h3 className="font-body text-label-lg uppercase tracking-widest text-light-on-primary mb-gutter-xs">
-            Atelier Concierge
+            Contact
           </h3>
           <p className="font-body text-body-md text-light-inverse-primary">Phone: {SITE.phoneDisplay}</p>
           <p className="font-body text-body-md text-light-inverse-primary">WhatsApp Orders: {SITE.whatsappDisplay}</p>
@@ -42,9 +41,9 @@ export default function Footer() {
       </div>
       <div className="border-t border-light-outline-variant/30 py-gutter-md px-gutter-lg max-w-[1360px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
         <span className="font-body text-label-md text-light-inverse-primary">
-          © {new Date().getFullYear()} {SITE.fullName}. All rights reserved.
+          © {new Date().getFullYear()} {SITE.name}. All rights reserved.
         </span>
-        <span className="font-mono text-mono-md text-light-inverse-primary">MONOCHROME EDITION</span>
+        <span className="font-body text-label-md text-light-inverse-primary">Brand names and logos belong to their owners.</span>
       </div>
     </footer>
   );

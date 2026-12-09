@@ -1,92 +1,41 @@
 "use client";
 
-import { useRouter } from "next/navigation";
-import { useState } from "react";
-import { useCart } from "@/lib/cart";
-import type { Product } from "@/lib/products";
+import Icon from "@/components/Icon";
+import { fullName, type Product } from "@/lib/products";
+import { SITE, whatsappUrl } from "@/lib/site";
+import { useAddToCart } from "@/lib/useAddToCart";
 
-function ChipGroup({
-  label,
-  options,
-  value,
-  onChange,
-  shape,
-}: {
-  label: string;
-  options: string[];
-  value: string;
-  onChange: (v: string) => void;
-  shape: "square" | "pill";
-}) {
-  return (
-    <div className="flex flex-col gap-gutter-sm">
-      <span className="font-body text-label-md uppercase tracking-widest text-light-on-surface">{label}</span>
-      <div className="flex flex-wrap gap-gutter-sm" role="group" aria-label={label}>
-        {options.map((opt) => {
-          const active = opt === value;
-          return (
-            <button
-              key={opt}
-              type="button"
-              aria-pressed={active}
-              onClick={() => onChange(opt)}
-              className={`px-gutter-md py-gutter-sm border transition-colors duration-200 ${
-                shape === "square"
-                  ? "rounded-sm font-mono text-mono-md"
-                  : "rounded-full font-body text-label-md uppercase tracking-widest"
-              } ${
-                active
-                  ? "bg-light-primary text-light-on-primary border-light-primary"
-                  : "bg-light-surface-container-lowest text-light-on-surface border-light-outline-variant hover:border-light-primary"
-              }`}
-            >
-              {opt}
-            </button>
-          );
-        })}
-      </div>
-    </div>
-  );
-}
+const BASE =
+  "flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-sm font-body text-label-lg uppercase tracking-widest transition-colors duration-200";
+const PRIMARY = `${BASE} bg-light-primary text-light-on-primary hover:bg-light-primary-container`;
+const SECONDARY = `${BASE} bg-light-surface-container-lowest text-light-on-surface border border-light-primary hover:bg-light-surface-container-low`;
 
-export default function ProductPurchase({ product }: { product: Product }) {
-  const router = useRouter();
-  const { add } = useCart();
-  const [size, setSize] = useState(product.defaultSize);
-  const [strap, setStrap] = useState(product.defaultStrap);
-
-  const addToCart = () => {
-    const variant = `${size} / ${strap}`;
-    add(
-      { id: product.id, name: product.name, price: product.price, variant, image: product.image },
-      `${product.name} (${variant}) added`,
-    );
-  };
+export default function ProductPurchase({ product: p }: { product: Product }) {
+  const addToCart = useAddToCart();
+  const priced = typeof p.price === "number";
 
   return (
     <>
-      <ChipGroup label="Case Diameter" options={product.sizes} value={size} onChange={setSize} shape="square" />
-      <ChipGroup label="Strap Finish" options={product.straps} value={strap} onChange={setStrap} shape="pill" />
-
       <div className="flex flex-col sm:flex-row gap-gutter-md pt-gutter-sm">
-        <button
-          type="button"
-          onClick={addToCart}
-          className="flex-1 inline-flex items-center justify-center px-gutter-xl py-gutter-md bg-light-primary text-light-on-primary rounded-sm font-body text-label-lg uppercase tracking-widest transition-colors duration-200 hover:bg-light-primary-container"
+        {priced && (
+          <button type="button" onClick={() => addToCart(p)} className={PRIMARY}>
+            <Icon name="add_shopping_cart" className="text-[18px]" />
+            Add to Cart
+          </button>
+        )}
+        <a
+          href={whatsappUrl(`Hello ${SITE.name}, I have a question about the ${fullName(p)}.`)}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={priced ? SECONDARY : PRIMARY}
         >
-          Add to Cart
-        </button>
-        <button
-          type="button"
-          onClick={() => {
-            addToCart();
-            router.push("/checkout");
-          }}
-          className="flex-1 inline-flex items-center justify-center px-gutter-xl py-gutter-md bg-light-surface-container-lowest text-light-on-surface border border-light-primary rounded-sm font-body text-label-lg uppercase tracking-widest transition-colors duration-200 hover:bg-light-surface-container-low"
-        >
-          Buy Now
-        </button>
+          <Icon name="chat" className="text-[18px]" />
+          Ask on WhatsApp
+        </a>
       </div>
+      <p className="font-body text-body-md text-light-on-surface-variant -mt-gutter-sm">
+        {priced ? "Questions about this watch? Ask us on WhatsApp." : "Message us on WhatsApp for the current price and availability."}
+      </p>
     </>
   );
 }

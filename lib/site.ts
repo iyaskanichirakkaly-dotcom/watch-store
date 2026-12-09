@@ -1,16 +1,16 @@
-export const SITE = {
-  name: "Watch Store",
-  fullName: "Watch Store",
-  phoneDisplay: "+91 77366 70950",
-  phoneHref: "tel:+917736670950",
-  whatsappDisplay: "+91 77366 70950",
-  // wa.me needs the full international number, digits only (country code, no "+").
-  whatsappNumber: "917736670950",
-  instagramHandle: "@iyaz_li_",
-  instagramUrl: "https://instagram.com/iyaz_li_",
-  email: "iyaskanichirakkal.y@gmail.com",
-} as const;
+// Contact details come from data/catalog.json, shared with the static html/ site.
+import catalog from "@/data/catalog.json";
+
+export const SITE = catalog.site;
 
 export function formatPrice(value: number) {
-  return "$" + value.toLocaleString("en-US");
+  return SITE.currency + value.toLocaleString(SITE.locale);
+}
+
+export function priceLabel(price: number | null) {
+  return typeof price === "number" ? formatPrice(price) : "Price on request";
+}
+
+export function whatsappUrl(text: string) {
+  return `https://wa.me/${SITE.whatsappNumber}?text=${encodeURIComponent(text)}`;
 }

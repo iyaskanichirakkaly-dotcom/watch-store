@@ -10,9 +10,9 @@ const raleway = Raleway({ subsets: ["latin"], variable: "--font-raleway", displa
 const sourceCode = Source_Code_Pro({ subsets: ["latin"], variable: "--font-source-code", display: "swap" });
 
 export const metadata: Metadata = {
-  title: { default: "Watch Store — Luxury Timepieces", template: "%s — Watch Store" },
+  title: { default: "Watch Store — Watches from Leading Brands", template: "%s — Watch Store" },
   description:
-    "Independent monochrome horology. Hand-finished cases, sapphire crystals and 72-hour mechanical reserves, ordered directly through our WhatsApp concierge.",
+    "Watches from leading brands and our own collection. Order or enquire directly on WhatsApp.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

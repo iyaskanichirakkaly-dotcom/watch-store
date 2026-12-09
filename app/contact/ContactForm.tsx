@@ -9,7 +9,7 @@ const labelText = "font-body text-label-md uppercase tracking-widest text-light-
 
 /**
  * There is no backend, so the inquiry is handed to the visitor's email app
- * (mailto:) addressed to the atelier, instead of pretending it was sent.
+ * (mailto:) addressed to the store, instead of pretending it was sent.
  */
 export default function ContactForm() {
   const [opened, setOpened] = useState(false);
@@ -35,7 +35,7 @@ export default function ContactForm() {
       </label>
       <label className="sm:col-span-2 flex flex-col gap-gutter-xs">
         <span className={labelText}>Subject</span>
-        <input name="subject" type="text" required placeholder="Timepiece availability, strap inquiry, or servicing" className={inputClass} />
+        <input name="subject" type="text" required placeholder="Watch availability, price, strap or servicing" className={inputClass} />
       </label>
       <label className="sm:col-span-2 flex flex-col gap-gutter-xs">
         <span className={labelText}>Message</span>

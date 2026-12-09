@@ -8,7 +8,7 @@ export type CartItem = {
   name: string;
   price: number;
   variant: string;
-  image: string;
+  image: string | null;
   qty: number;
 };
 
@@ -18,7 +18,9 @@ type CartContextValue = {
   ready: boolean;
   count: number;
   subtotal: number;
-  add: (item: Omit<CartItem, "qty">, toastMessage?: string) => void;
+  add: (item: Omit<CartItem, "qty">) => void;
+  /** Show a short message in the corner. */
+  notify: (message: string) => void;
   updateQty: (id: string, variant: string, delta: number) => void;
   remove: (id: string, variant: string) => void;
   clear: () => void;
@@ -66,19 +68,15 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
     toastTimer.current = setTimeout(() => setToast(null), 2400);
   }, []);
 
-  const add = useCallback<CartContextValue["add"]>(
-    (item, toastMessage) => {
-      setItems((prev) => {
-        const existing = prev.find((i) => i.id === item.id && i.variant === item.variant);
-        if (existing) {
-          return prev.map((i) => (i === existing ? { ...i, qty: i.qty + 1 } : i));
-        }
-        return [...prev, { ...item, qty: 1 }];
-      });
-      showToast(toastMessage ?? `${item.name} added to bag`);
-    },
-    [showToast],
-  );
+  const add = useCallback<CartContextValue["add"]>((item) => {
+    setItems((prev) => {
+      const existing = prev.find((i) => i.id === item.id && i.variant === item.variant);
+      if (existing) {
+        return prev.map((i) => (i === existing ? { ...i, qty: i.qty + 1 } : i));
+      }
+      return [...prev, { ...item, qty: 1 }];
+    });
+  }, []);
 
   const updateQty = useCallback((id: string, variant: string, delta: number) => {
     setItems((prev) =>
@@ -101,11 +99,12 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
       count: items.reduce((s, i) => s + i.qty, 0),
       subtotal: items.reduce((s, i) => s + i.price * i.qty, 0),
       add,
+      notify: showToast,
       updateQty,
       remove,
       clear,
     }),
-    [items, ready, add, updateQty, remove, clear],
+    [items, ready, add, showToast, updateQty, remove, clear],
   );
 
   return (
