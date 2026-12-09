@@ -1,0 +1,390 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop Collection — IYAZ Horology</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#000000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1A1C1D',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#5D5F58',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DFE1D7',
+        'light-on-secondary-container': '#1A1C16',
+        'light-tertiary': '#000000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#1F1B19',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9FAF0',
+        'light-on-background': '#1A1C16',
+        'light-surface': '#F9FAF0',
+        'light-surface-dim': '#D9DBD1',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4EA',
+        'light-surface-container': '#EDEFE5',
+        'light-surface-container-high': '#E8E9DF',
+        'light-surface-container-highest': '#E2E3D9',
+        'light-on-surface': '#1A1C16',
+        'light-surface-variant': '#E0E3E5',
+        'light-on-surface-variant': '#444749',
+        'light-outline': '#747779',
+        'light-outline-variant': '#C4C7C9',
+        'light-inverse-surface': '#2F312B',
+        'light-inverse-on-surface': '#F0F2E7',
+        'light-inverse-primary': '#C6C6C7',
+        'dark-primary': '#C6C6C7',
+        'dark-on-primary': '#2F3132',
+        'dark-primary-container': '#111314',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#C6C7BE',
+        'dark-on-secondary': '#2F312B',
+        'dark-secondary-container': '#454840',
+        'dark-on-secondary-container': '#FFFFFF',
+        'dark-tertiary': '#CEC5C1',
+        'dark-on-tertiary': '#342F2D',
+        'dark-tertiary-container': '#161210',
+        'dark-on-tertiary-container': '#FFFFFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#12140F',
+        'dark-on-background': '#E2E3D9',
+        'dark-surface': '#12140F',
+        'dark-surface-dim': '#12140F',
+        'dark-surface-bright': '#373A33',
+        'dark-surface-container-lowest': '#0C0F0A',
+        'dark-surface-container-low': '#1A1C16',
+        'dark-surface-container': '#1E201A',
+        'dark-surface-container-high': '#282B24',
+        'dark-surface-container-highest': '#33362F',
+        'dark-on-surface': '#E2E3D9',
+        'dark-surface-variant': '#444749',
+        'dark-on-surface-variant': '#C4C7C9',
+        'dark-outline': '#8E9193',
+        'dark-outline-variant': '#444749',
+        'dark-inverse-surface': '#E2E3D9',
+        'dark-inverse-on-surface': '#2F312B',
+        'dark-inverse-primary': '#5D5E60',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.75px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '1px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'card-hover': '450ms',
+        'surface-enter': '350ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.25, 0.1, 0.25, 1)',
+        'card-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..600&amp;family=Raleway:wght@300;400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-[1360px] mx-auto px-gutter-lg h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="../home/Home.html" class="font-headline text-headline-md tracking-widest uppercase text-light-on-surface">
+          IYAZ
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="../home/Home.html" class="font-body text-label-lg uppercase tracking-widest text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Home</a>
+          <a href="../shop/Shop.html" class="font-body text-label-lg uppercase tracking-widest text-light-primary border-b border-light-primary pb-1">Shop</a>
+          <a href="../contact/Contact.html" class="font-body text-label-lg uppercase tracking-widest text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../shop/Shop.html" aria-label="Search collection" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">search</span>
+          </a>
+          <a href="../cart/Cart.html" aria-label="Shopping bag" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+            <span id="nav-bag-count" class="absolute top-1 right-1 min-w-4 h-4 px-1 rounded-full bg-light-primary text-light-on-primary font-mono text-[11px] flex items-center justify-center tabular-nums">2</span>
+          </a>
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="hidden md:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-gutter-lg py-gutter-md">
+        <nav class="flex flex-col gap-gutter-md">
+          <a href="../home/Home.html" class="font-body text-label-lg uppercase tracking-widest text-light-on-surface-variant">Home</a>
+          <a href="../shop/Shop.html" class="font-body text-label-lg uppercase tracking-widest text-light-primary">Shop</a>
+          <a href="../cart/Cart.html" class="font-body text-label-lg uppercase tracking-widest text-light-on-surface-variant">Cart</a>
+          <a href="../contact/Contact.html" class="font-body text-label-lg uppercase tracking-widest text-light-on-surface-variant">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-[1360px] w-full mx-auto px-gutter-lg py-section">
+      <!-- Page Header -->
+      <div class="flex flex-col gap-gutter-sm mb-gutter-xl border-b border-light-outline-variant pb-gutter-xl">
+        <span class="font-body text-label-md uppercase tracking-widest text-light-on-surface-variant">Horological Catalog</span>
+        <h1 class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface">The Collection</h1>
+        <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose">
+          Explore our permanent collection of mechanical automatics, column-wheel chronographs, and minimalist dress timepieces.
+        </p>
+      </div>
+
+      <!-- Search, Filters & Sorting Bar -->
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-lg mb-gutter-xl">
+        <!-- Category Filter Chips -->
+        <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter by category">
+          <button type="button" data-filter="All" onclick="setFilter(&#39;All&#39;)" data-component-id="chip-filter-active" data-component-type="chip" data-component-variant="filter" aria-pressed="true" class="filter-chip inline-flex items-center px-gutter-md py-gutter-sm bg-light-primary text-light-on-primary border border-light-primary rounded-full font-body uppercase tracking-widest transition-colors duration-state-change">
+            <span data-design-text-token="label-md" class="text-label-md">All</span>
+          </button>
+          <button type="button" data-filter="Automatic" onclick="setFilter(&#39;Automatic&#39;)" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip inline-flex items-center px-gutter-md py-gutter-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant rounded-full font-body uppercase tracking-widest transition-colors duration-state-change hover:border-light-primary">
+            <span data-design-text-token="label-md" class="text-label-md">Automatic</span>
+          </button>
+          <button type="button" data-filter="Chronograph" onclick="setFilter(&#39;Chronograph&#39;)" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip inline-flex items-center px-gutter-md py-gutter-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant rounded-full font-body uppercase tracking-widest transition-colors duration-state-change hover:border-light-primary">
+            <span data-design-text-token="label-md" class="text-label-md">Chronograph</span>
+          </button>
+          <button type="button" data-filter="Minimalist" onclick="setFilter(&#39;Minimalist&#39;)" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip inline-flex items-center px-gutter-md py-gutter-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant rounded-full font-body uppercase tracking-widest transition-colors duration-state-change hover:border-light-primary">
+            <span data-design-text-token="label-md" class="text-label-md">Minimalist</span>
+          </button>
+        </div>
+
+        <!-- Search & Sort -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-md">
+          <div class="relative flex items-center min-w-[260px]">
+            <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none">search</span>
+            <input id="shop-search" type="search" oninput="renderCatalog()" placeholder="Search model or reference..." class="w-full pl-10 pr-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0">
+          </div>
+
+          <select id="shop-sort" onchange="renderCatalog()" aria-label="Sort timepieces" class="px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+            <option value="featured">Sort: Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Result Count -->
+      <div class="mb-gutter-lg flex items-center justify-between">
+        <span id="result-count" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">6 TIMEPIECES</span>
+      </div>
+
+      <!-- Product Grid -->
+      <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+        <!-- Populated by script -->
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-primary-container text-light-on-primary-container border-t border-light-outline-variant">
+      <div class="max-w-[1360px] mx-auto px-gutter-lg py-section grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <div class="md:col-span-5 flex flex-col gap-gutter-md">
+          <span class="font-headline text-headline-md tracking-widest uppercase text-light-on-primary">IYAZ</span>
+          <p class="font-body text-body-md text-light-inverse-primary max-w-prose">
+            Monochrome luxury horology crafted with architectural restraint. Direct concierge acquisition and insured worldwide delivery.
+          </p>
+        </div>
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-body text-label-lg uppercase tracking-widest text-light-on-primary mb-gutter-xs">Navigation</h3>
+          <a href="../home/Home.html" class="font-body text-body-md text-light-inverse-primary hover:text-light-on-primary">Home</a>
+          <a href="../shop/Shop.html" class="font-body text-body-md text-light-inverse-primary hover:text-light-on-primary">Shop Collection</a>
+          <a href="../cart/Cart.html" class="font-body text-body-md text-light-inverse-primary hover:text-light-on-primary">Shopping Bag</a>
+          <a href="../checkout/Checkout.html" class="font-body text-body-md text-light-inverse-primary hover:text-light-on-primary">WhatsApp Checkout</a>
+          <a href="../contact/Contact.html" class="font-body text-body-md text-light-inverse-primary hover:text-light-on-primary">Contact Atelier</a>
+        </div>
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <h3 class="font-body text-label-lg uppercase tracking-widest text-light-on-primary mb-gutter-xs">Atelier Concierge</h3>
+          <p class="font-body text-body-md text-light-inverse-primary">Phone: +91 9961821977</p>
+          <p class="font-body text-body-md text-light-inverse-primary">WhatsApp Orders: 776670950</p>
+          <p class="font-body text-body-md text-light-inverse-primary">Instagram: @iyaz_li_</p>
+          <p class="font-body text-body-md text-light-inverse-primary">Email: iyaskanichirakkal.y@gmail.com</p>
+        </div>
+      </div>
+      <div class="border-t border-light-outline-variant/30 py-gutter-md px-gutter-lg max-w-[1360px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+        <span class="font-body text-label-md text-light-inverse-primary">© 2026 IYAZ Horology. All rights reserved.</span>
+        <span class="font-mono text-mono-md text-light-inverse-primary">MONOCHROME EDITION</span>
+      </div>
+    </footer>
+  </div>
+
+  <div id="bag-toast" class="hidden fixed bottom-6 right-6 z-50 bg-light-primary text-light-on-primary px-gutter-lg py-gutter-md rounded-sm border border-light-outline-variant flex items-center gap-gutter-sm">
+    <span class="material-symbols-outlined text-[18px]">check_circle</span>
+    <span id="bag-toast-msg" class="font-body text-label-lg">Added to bag</span>
+  </div>
+
+  <script data-stitch-original-script="9aa1f55ea49b6337===../../images/watch_nocturne.jpg|||eb0822b5d5def795===../../images/watch_aurelia.jpg|||444d9371b18af4cb===../../images/watch_obsidian.jpg|||90e6fa65e4b988eb===../../images/watch_monolith.jpg|||0a9b0c0d87fac5e6===../../images/watch_sovereign.jpg|||ef8d287ebf1e7d0d===../../images/cat_minimalist.jpg|||9aa1f55ea49b6337===../../images/watch_nocturne.jpg|||90e6fa65e4b988eb===../../images/watch_monolith.jpg">
+    const PRODUCTS = [
+      { id: 'nocturne', ref: 'REF. IY-014', name: 'Nocturne Automatic', spec: '40mm Brushed Steel · Obsidian Dial', category: 'Automatic', price: 2450, variant: '40mm / Black Alligator', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBJXf2qTHSIfZl_xgowCqH9z71yQLcvzJePczYnVuDJuUrN-5TJ2YyD-oDSnS8zPVhDoBUn28MQqaV_6ueJyLDkTd78d-46NkXWGCGNGhxUjL_56g1sbBIb4vcxX7cI4z7ifItTl_M5HQMxDYxO1SVsCBTmS0G39eJM3nTETyZSfXpgxpz4RH5IOxcs-F6CuBw8P95TLbq5bd9qMfQ5wqYLsSk7Q9XBosFPuSfmkxnk6zW2SViIQuJprg' },
+      { id: 'aurelia', ref: 'REF. IY-022', name: 'Aurelia Integrated', spec: '39mm Integrated Steel · Silver Sunray', category: 'Automatic', price: 2890, variant: '39mm / Brushed Steel', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBRNAtJiZHMn2xeq1H26Z8UjPPMaAdrPIOKkD6jJ16bcmGYPsLzh6aBMomNomXr5EYAyTGL_aC9Nl0EdL1wfIDB_9GAEhLpF12HgH7xWE0M654JBBViyD9nTdeuzVAcBQwaKQUE7tARpPCNLKtmZt5ppdjJmjXA2iEqU_BqvEFdqOl9xxzCUNye_DofvikQi18lEBM2YcfhO5btTxwNbq11uuqjG-jSn-zHk8iYrMAgo_goxGFdwF8y' },
+      { id: 'obsidian', ref: 'REF. IY-031', name: 'Obsidian Ceramic', spec: '41mm Matte Ceramic · 200m Diver', category: 'Automatic', price: 3250, variant: '41mm / FKM Rubber', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCK2aV13t_1yW98d62WwZz-buMS_Ndas7B5KGEQY05f9jv-Aa65iRx5YmW_AU47D8__SwncwphrLqx_WO4BvxwI2ark3X2xmGYRx9oNcjW17pZoRlGF8GQbH_wJ24NQ7pjDWe_VeJkHxL3l54ud7KYs0dGa90hSgqqZNVS7-h2lXyv6zg0RSWjR2zC0U0QvXWahvF4QuesikM4ySjeKNKyufIKjpefmnDxKRDMc6assYcNvrGskIbCl7w' },
+      { id: 'monolith', ref: 'REF. IY-008', name: 'Monolith Panda', spec: '40mm Column-Wheel · Steel Link', category: 'Chronograph', price: 3150, variant: '40mm / Brushed Steel', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCiPi4GvR-ApbvtTfUdxqGDdSCRJvTFEwvLtRg8XfrZtF0gknpmqndRpyL_ldPQQvj6Ye8oyNyZddSorxX-YEGUn6AKmj2oO-NEJY9FpWgYU0WKpMAmZv5zpsMa4BYkRU4HHksAlpCrfXqpEV1TfyokMyf9Lv-PcZfmGDHTkrAq03EhdUv-FtzisEZCXsQLoLMMtn0Kx3YHoct_mmcJKVHFabkJ63DxzQ6urHDwzmtM_AyUggxLeByb' },
+      { id: 'sovereign', ref: 'REF. IY-019', name: 'Sovereign Thin', spec: '38mm Ultra-Thin · Anthracite Dial', category: 'Minimalist', price: 1890, variant: '38mm / Black Calfskin', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCfUd3A_NO8En9_97vwPY0owSgFH598ZHpae51I7w6wAo-S_jXcYjDxrOiPv-8Qhyv5WkhYgGohxO70xDRBRfrQySCSF0Gs0ItN7XzTe5hyRfb7TiBMv9OnkxeMrkzz8yxfQTkxrKHZ1mSKvVVFMmkdlZzfXxYn7t3BPVhKpd6Fqy6doaYVl0rSqhjadkrm5fAeF5ZHyUobOY4N6kcOtoiZ4kBrTIxO-ZlTqQw9yVpkm3CuPTC5W6o4ims' },
+      { id: 'lumiere', ref: 'REF. IY-027', name: 'Lumière Mesh', spec: '36mm Pure White · Milanese Mesh', category: 'Minimalist', price: 1650, variant: '36mm / Steel Mesh', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCi4nwIJC6MDpYgUC-oJDZWNjgkj1g5GNO6kKwHk09ZmZsVbAuPeybwVl0wvh__sVkqCfruRUtRhqGDHxlaLw1zw49W59umVkBrfy7UpJE0YgBO-OIB8dK-VII3cWf9yyIU_nc1eGhOCrQnEjWKrKEDxawZMSpQOiYfjY-bv_Z7mVj_0PnTuORuewzWTQsgE2Vl9GH4hNWbM-iw2UUgGnMHLjTSSlrW_EMfDL938-BlVVijLUiPhhByPQ' }
+    ];
+
+    let activeCategory = 'All';
+
+    function setFilter(cat) {
+      activeCategory = cat;
+      document.querySelectorAll('.filter-chip').forEach(btn => {
+        const isMatch = btn.dataset.filter === cat;
+        btn.setAttribute('aria-pressed', isMatch ? 'true' : 'false');
+        if (isMatch) {
+          btn.className = 'filter-chip inline-flex items-center px-gutter-md py-gutter-sm bg-light-primary text-light-on-primary border border-light-primary rounded-full font-body uppercase tracking-widest transition-colors duration-state-change';
+        } else {
+          btn.className = 'filter-chip inline-flex items-center px-gutter-md py-gutter-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant rounded-full font-body uppercase tracking-widest transition-colors duration-state-change hover:border-light-primary';
+        }
+      });
+      renderCatalog();
+    }
+
+    function renderCatalog() {
+      const q = (document.getElementById('shop-search').value || '').toLowerCase().trim();
+      const sort = document.getElementById('shop-sort').value;
+      let list = PRODUCTS.filter(p => {
+        const catOk = activeCategory === 'All' || p.category === activeCategory;
+        const qOk = !q || p.name.toLowerCase().includes(q) || p.ref.toLowerCase().includes(q) || p.spec.toLowerCase().includes(q);
+        return catOk && qOk;
+      });
+      if (sort === 'price-asc') list.sort((a, b) => a.price - b.price);
+      if (sort === 'price-desc') list.sort((a, b) => b.price - a.price);
+
+      document.getElementById('result-count').textContent = list.length + (list.length === 1 ? ' TIMEPIECE' : ' TIMEPIECES');
+      const grid = document.getElementById('product-grid');
+      if (list.length === 0) {
+        grid.innerHTML = '<div class="col-span-full py-section text-center border border-light-outline-variant bg-light-surface-container-lowest rounded-sm"><p class="font-headline text-headline-md text-light-on-surface mb-gutter-sm">No timepieces match your selection</p><button type="button" onclick="document.getElementById(\'shop-search\').value=\'\';setFilter(\'All\')" class="font-body text-label-lg uppercase tracking-widest underline underline-offset-4 text-light-on-surface">Reset Filters</button></div>';
+        return;
+      }
+      grid.innerHTML = list.map(p => `
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-light-primary">
+          <a href="../product-details/ProductDetails.html?id=${p.id}" class="block bg-light-surface-container-low aspect-[3/4] overflow-hidden">
+            <img src="${p.image}" alt="${p.name}" class="w-full h-full object-cover transition-transform duration-card-hover ease-card-hover group-hover:scale-105">
+          </a>
+          <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+            <header class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant">${p.ref}</span>
+              <a href="../product-details/ProductDetails.html?id=${p.id}" class="hover:underline">
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">${p.name}</h3>
+              </a>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">${p.spec}</p>
+            </header>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+              <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface tabular-nums">$${p.price.toLocaleString()}</span>
+              <button type="button" onclick="addToBag('${p.id}', '${p.name}', ${p.price}, '${p.variant}', '${p.image}')" class="px-gutter-md py-gutter-sm bg-light-primary text-light-on-primary rounded-sm font-body uppercase tracking-widest transition-colors duration-state-change hover:bg-light-primary-container">
+                <span data-design-text-token="label-md" class="text-label-md">Add to Bag</span>
+              </button>
+            </footer>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function getCart() {
+      try {
+        const raw = localStorage.getItem('iyaz_cart');
+        return raw ? JSON.parse(raw) : [
+          { id: 'nocturne', name: 'Nocturne Automatic', price: 2450, variant: '40mm / Black Alligator', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBJXf2qTHSIfZl_xgowCqH9z71yQLcvzJePczYnVuDJuUrN-5TJ2YyD-oDSnS8zPVhDoBUn28MQqaV_6ueJyLDkTd78d-46NkXWGCGNGhxUjL_56g1sbBIb4vcxX7cI4z7ifItTl_M5HQMxDYxO1SVsCBTmS0G39eJM3nTETyZSfXpgxpz4RH5IOxcs-F6CuBw8P95TLbq5bd9qMfQ5wqYLsSk7Q9XBosFPuSfmkxnk6zW2SViIQuJprg', qty: 1 },
+          { id: 'monolith', name: 'Monolith Panda', price: 3150, variant: '40mm / Brushed Steel', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCiPi4GvR-ApbvtTfUdxqGDdSCRJvTFEwvLtRg8XfrZtF0gknpmqndRpyL_ldPQQvj6Ye8oyNyZddSorxX-YEGUn6AKmj2oO-NEJY9FpWgYU0WKpMAmZv5zpsMa4BYkRU4HHksAlpCrfXqpEV1TfyokMyf9Lv-PcZfmGDHTkrAq03EhdUv-FtzisEZCXsQLoLMMtn0Kx3YHoct_mmcJKVHFabkJ63DxzQ6urHDwzmtM_AyUggxLeByb', qty: 1 }
+        ];
+      } catch (e) { return []; }
+    }
+    function updateBadge() {
+      const total = getCart().reduce((sum, item) => sum + item.qty, 0);
+      document.getElementById('nav-bag-count').textContent = total;
+    }
+    function addToBag(id, name, price, variant, image) {
+      const cart = getCart();
+      const existing = cart.find(i => i.id === id && i.variant === variant);
+      if (existing) existing.qty += 1;
+      else cart.push({ id, name, price, variant, image, qty: 1 });
+      try { localStorage.setItem('iyaz_cart', JSON.stringify(cart)); } catch (e) {}
+      updateBadge();
+      const toast = document.getElementById('bag-toast');
+      document.getElementById('bag-toast-msg').textContent = name + ' added to bag';
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 2400);
+    }
+
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+
+    renderCatalog();
+    updateBadge();
+  </script>
+
+
+</body></html>

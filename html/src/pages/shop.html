@@ -1,0 +1,32 @@
+<!-- title: Shop Collection — Watch Store | page: shop -->
+      <div class="max-w-[1360px] w-full mx-auto px-gutter-lg py-section">
+        <div class="mb-gutter-xl border-b border-light-outline-variant pb-gutter-xl flex flex-col gap-gutter-sm">
+          <span class="font-body text-label-md uppercase tracking-widest text-light-on-surface-variant">Full Catalog</span>
+          <h1 class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface">All Watches</h1>
+          <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose">
+            Watches from Citizen, Pagani Design, Britime London, Matrix, Rolex and our own Watch Store collection. Filter by style or brand, or search by name.
+          </p>
+        </div>
+
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-lg mb-gutter-xl">
+          <div id="filter-chips" class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter by category"></div>
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-md">
+            <div class="relative flex items-center min-w-[260px]">
+              <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none">search</span>
+              <input id="shop-search" type="search" placeholder="Search brand or model..." aria-label="Search brand or model" class="w-full pl-10 pr-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0">
+            </div>
+            <select id="shop-brand" aria-label="Filter by brand" class="px-gutter-md py-gutter-sm pr-10 bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0"></select>
+            <select id="shop-sort" aria-label="Sort timepieces" class="px-gutter-md py-gutter-sm pr-10 bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name">Name: A to Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="mb-gutter-lg">
+          <span id="result-count" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums"></span>
+        </div>
+        <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch"></div>
+      </div>

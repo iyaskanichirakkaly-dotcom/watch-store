@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Bag — Watch Store</title>
+  <meta name="description" content="Watches from leading brands and our own collection. Order or enquire directly on WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..600&family=Raleway:wght@300;400;500;600;700&family=Source+Code+Pro:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body data-page="cart" class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+  <div class="min-h-screen flex flex-col">
+    <header id="site-header" class="sticky top-0 z-40 h-20 bg-light-surface-container-lowest border-b border-light-outline-variant"></header>
+    <main class="flex-1">
+      <div class="max-w-[1360px] w-full mx-auto px-gutter-lg py-section">
+        <div class="mb-gutter-xl border-b border-light-outline-variant pb-gutter-xl flex flex-col gap-gutter-sm">
+          <span class="font-body text-label-md uppercase tracking-widest text-light-on-surface-variant">Your Selection</span>
+          <h1 class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface">Shopping Bag</h1>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div id="cart-items" class="lg:col-span-8 flex flex-col gap-gutter-md"></div>
+
+          <aside class="lg:col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-xl flex flex-col gap-gutter-lg">
+            <h2 class="font-headline text-headline-md text-light-on-surface border-b border-light-outline-variant pb-gutter-md">Order Summary</h2>
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="font-body text-body-md text-light-on-surface-variant">Subtotal</span>
+                <span id="cart-subtotal" class="font-body text-title-md text-light-on-surface tabular-nums">$0</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="font-body text-body-md text-light-on-surface-variant">Shipping</span>
+                <span class="font-body text-body-md text-light-on-surface">Confirmed on WhatsApp</span>
+              </div>
+              <div class="border-t border-light-outline-variant pt-gutter-md mt-gutter-xs flex items-center justify-between">
+                <span class="font-body text-title-lg text-light-on-surface">Total</span>
+                <span id="cart-total" class="font-headline text-headline-md text-light-on-surface tabular-nums">$0</span>
+              </div>
+            </div>
+            <a id="checkout-link" href="checkout.html" class="w-full inline-flex items-center justify-center px-gutter-xl py-gutter-md bg-light-primary text-light-on-primary rounded-sm font-body text-label-lg uppercase tracking-widest transition-colors duration-200 hover:bg-light-primary-container">Proceed to Checkout</a>
+            <a href="shop.html" class="text-center font-body text-label-md uppercase tracking-widest text-light-on-surface-variant hover:text-light-on-surface underline underline-offset-4">Continue Shopping</a>
+          </aside>
+        </div>
+      </div>
+    </main>
+    <footer id="site-footer"></footer>
+  </div>
+</body>
+</html>

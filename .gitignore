@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+.env*.local
+
+# Original Stitch export (same contents as ui/)
+stitch_luxury_watch_e_commerce_store.zip

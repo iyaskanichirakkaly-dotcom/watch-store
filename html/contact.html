@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Watch Store</title>
+  <meta name="description" content="Watches from leading brands and our own collection. Order or enquire directly on WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..600&family=Raleway:wght@300;400;500;600;700&family=Source+Code+Pro:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body data-page="contact" class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+  <div class="min-h-screen flex flex-col">
+    <header id="site-header" class="sticky top-0 z-40 h-20 bg-light-surface-container-lowest border-b border-light-outline-variant"></header>
+    <main class="flex-1">
+      <div class="max-w-[1360px] w-full mx-auto px-gutter-lg py-section">
+        <div class="mb-gutter-xl border-b border-light-outline-variant pb-gutter-xl flex flex-col gap-gutter-sm">
+          <span class="font-body text-label-md uppercase tracking-widest text-light-on-surface-variant">Private Client Services</span>
+          <h1 class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface">Contact Us</h1>
+          <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose">Ask about a watch, its price or availability, straps, or servicing. We are happy to help.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <section class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-xl flex flex-col gap-gutter-lg">
+            <h2 class="font-headline text-headline-md text-light-on-surface">Send an Inquiry</h2>
+            <form id="contact-form" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-body text-label-md uppercase tracking-widest text-light-on-surface">Full Name</span>
+                <input name="name" type="text" required autocomplete="name" placeholder="Your full name" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-body text-label-md uppercase tracking-widest text-light-on-surface">Email Address</span>
+                <input name="email" type="email" required autocomplete="email" placeholder="you@domain.com" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0">
+              </label>
+              <label class="sm:col-span-2 flex flex-col gap-gutter-xs">
+                <span class="font-body text-label-md uppercase tracking-widest text-light-on-surface">Subject</span>
+                <input name="subject" type="text" required placeholder="Watch availability, price, strap or servicing" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0">
+              </label>
+              <label class="sm:col-span-2 flex flex-col gap-gutter-xs">
+                <span class="font-body text-label-md uppercase tracking-widest text-light-on-surface">Message</span>
+                <textarea name="message" rows="5" required placeholder="How can we help?" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0"></textarea>
+              </label>
+              <div class="sm:col-span-2 pt-gutter-xs flex flex-wrap items-center gap-gutter-md">
+                <button type="submit" class="inline-flex items-center justify-center px-gutter-xl py-gutter-md bg-light-primary text-light-on-primary rounded-sm font-body text-label-lg uppercase tracking-widest transition-colors duration-200 hover:bg-light-primary-container">Send Inquiry</button>
+                <span id="contact-success" role="status" class="hidden font-body text-body-md text-light-on-surface">Your email app should now open with the inquiry ready to send.</span>
+              </div>
+            </form>
+          </section>
+
+          <aside class="lg:col-span-5">
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-xl flex flex-col gap-gutter-lg">
+              <h2 class="font-headline text-headline-md text-light-on-surface border-b border-light-outline-variant pb-gutter-md">Direct Channels</h2>
+              <div class="flex items-start gap-gutter-md">
+                <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-light-on-surface mt-0.5">call</span>
+                <div class="min-w-0">
+                  <span class="font-body text-label-md uppercase tracking-widest text-light-on-surface-variant block">Telephone</span>
+                  <a data-site="phoneDisplay" data-site-href="phoneHref" class="font-mono text-title-md text-light-on-surface hover:underline"></a>
+                </div>
+              </div>
+              <div class="flex items-start gap-gutter-md">
+                <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-light-on-surface mt-0.5">photo_camera</span>
+                <div class="min-w-0">
+                  <span class="font-body text-label-md uppercase tracking-widest text-light-on-surface-variant block">Instagram</span>
+                  <a data-site="instagramHandle" data-site-href="instagramUrl" target="_blank" rel="noopener noreferrer" class="font-body text-title-md text-light-on-surface hover:underline"></a>
+                </div>
+              </div>
+              <div class="flex items-start gap-gutter-md">
+                <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-light-on-surface mt-0.5">mail</span>
+                <div class="min-w-0">
+                  <span class="font-body text-label-md uppercase tracking-widest text-light-on-surface-variant block">Email</span>
+                  <a data-site="email" data-site-href="emailHref" class="font-body text-title-md text-light-on-surface hover:underline break-all"></a>
+                </div>
+              </div>
+              <div class="flex items-start gap-gutter-md">
+                <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-light-on-surface mt-0.5">chat</span>
+                <div class="min-w-0">
+                  <span class="font-body text-label-md uppercase tracking-widest text-light-on-surface-variant block">WhatsApp Orders</span>
+                  <a data-site="whatsappDisplay" data-site-href="whatsappHref" target="_blank" rel="noopener noreferrer" class="font-mono text-title-md text-light-on-surface hover:underline"></a>
+                </div>
+              </div>
+            </article>
+          </aside>
+        </div>
+      </div>
+    </main>
+    <footer id="site-footer"></footer>
+  </div>
+</body>
+</html>
